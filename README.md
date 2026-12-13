@@ -1,3 +1,5 @@
+![Config Label Path](docs/images/banner.svg)
+
 # experius/module-configlabelpath
 
 ## Business value / Commercial overview
